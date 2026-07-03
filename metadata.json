@@ -1,0 +1,6 @@
+{
+  "name": "SRS Document Generator",
+  "description": "Generate fully-compliant, highly detailed, and professional Software Requirements Specification (SRS) documents based on project descriptions, using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
